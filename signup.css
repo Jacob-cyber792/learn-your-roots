@@ -1,0 +1,69 @@
+body {
+  background-color: #fff8ee;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+h1 {
+  color: #b3541e;
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+h2 {
+  color: #b3541e;
+  font-size: 22px;
+  margin-top: 0;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.box {
+  background-color: white;
+  border: 2px solid #ffcc99;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  text-align: left;
+  box-shadow: 0px 2px 6px #e0e0e0;
+}
+
+/* SIGN UP FORM */
+form {
+  background-color: white;
+  border: 2px solid #ffcc99;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 500px;
+  text-align: left;
+  box-shadow: 0px 2px 6px #e0e0e0;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #b3541e;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  border-color: #b3541e;
+  outline:
