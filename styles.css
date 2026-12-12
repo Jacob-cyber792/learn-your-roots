@@ -216,3 +216,13 @@ textarea {
   margin: 0;
   font-size: 1rem;
 }
+
+.recipe-list {
+  margin: 8px 0;
+  padding-left: 1.5em;
+  text-align: left;
+}
+
+.recipe-list li {
+  margin: 6px 0;
+}
