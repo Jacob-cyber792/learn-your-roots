@@ -1,41 +1,55 @@
-
 <!DOCTYPE html>
 <html lang="en">
-    <html>
 <head>
     <meta charset="UTF-8">
-    <title>Page title</title>
-    <link rel="stylesheet" href="contact.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us | Learn Your Roots</title>
+    <meta name="description" content="Ask a question or request a food to learn. Contact Learn Your Roots in Eldoret, Kenya.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-<header>
-    <a href="recipes.html
- "> Recipes to try out</a>
- <a href="contact.html">Contact us through</a>
- <a href="timetable.html"> Daily live channel</a>
- <a href="signup.html">Sign Yourself Up</a>
-<h1>Contact Us</h1>
-<p>Do you have a question? Do you want us to teach a food you love?</p>
-<p>Talk to us, we will answer you.</p>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<h2>Our Details</h2>
-<p>Email: learnyourroots@gmail.com</p>
-<p>Location: Eldoret, Kenya</p>
-<p>YouTube: Learn Your Roots</p>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">About</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<h2>Send Us A Message</h2>
+    <main id="main-content">
+        <h1 class="page-title">Contact Us</h1>
 
-<form>
-<p>Your Message:</p>
-<textarea placeholder="Type your message here"></textarea>
+        <div class="container">
+            <p>Do you have a question? Do you want us to teach a food you love?</p>
+            <p>Talk to us, we will answer you.</p>
 
-<br>
-<br>
-<input type="submit" value="Send Message">
-</form>
+            <h2>Our Details</h2>
+            <p>Email: <a href="mailto:learnyourroots@gmail.com">learnyourroots@gmail.com</a></p>
+            <p>Location: Eldoret, Kenya</p>
+            <p>YouTube: Learn Your Roots</p>
 
+            <h2>Send Us A Message</h2>
+            <form class="form" method="post">
+                <div class="field">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" placeholder="Type your message here" required></textarea>
+                </div>
+                <button class="button" type="submit">Send Message</button>
+            </form>
+        </div>
+    </main>
 
-
+    <footer class="site-footer">
+        <p>Learn Your Roots 2026 &middot; Made in Kenya</p>
+    </footer>
 </body>
 </html>

@@ -1,54 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
-    <html>
 <head>
     <meta charset="UTF-8">
-    <title>Page title</title>
-    <link rel="stylesheet" href="signup.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign Up for Cooking Classes | Learn Your Roots</title>
+    <meta name="description" content="Sign up for a live Learn Your Roots cooking class. Payment is required to join.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<h1>Sign Up For Cooking Classes</h1>
-<p>Fill this form to join our live cooking classes.</p>
-<p><b>Please note: You must pay to join the classes.</b></p>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">About</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="signup.html" aria-current="page">Sign Up</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<form>
-<p>Your Full Name:</p>
-<input type="text" placeholder="Type your full name">
+    <main id="main-content">
+        <h1 class="page-title">Sign Up For Cooking Classes</h1>
 
-<p>Your Phone Number:</p>
-<input type="text" placeholder="Type your phone number">
+        <div class="container">
+            <p>Fill this form to join our live cooking classes.</p>
+            <p class="notice">Please note: You must pay to join the classes.</p>
 
-<p>Your Email:</p>
-<input type="text" placeholder="Type your email">
+            <form class="form" method="post">
+                <div class="field">
+                    <label for="full-name">Your Full Name</label>
+                    <input type="text" id="full-name" name="full_name" autocomplete="name" placeholder="Type your full name" required>
+                </div>
 
-<p>Which Class Do You Want To Join?</p>
-<select>
-<option>Ugali + Sukuma Wiki - Monday - Ksh 500</option>
-<option>Soft Chapati - Wednesday - Ksh 500</option>
-<option>Pilau - Friday - Ksh 500</option>
-<option>Githeri + Mukimo - Saturday - Ksh 500</option>
-<option>Beef Stew + Mandazi + Kenyan Chai - Sunday - Ksh 500</option>
-<option>All Classes - Ksh 2000</option>
-</select>
+                <div class="field">
+                    <label for="phone">Your Phone Number</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="Type your phone number" required>
+                </div>
 
+                <div class="field">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="Type your email" required>
+                </div>
 
-<p>Have You Cooked Before?</p>
-<input type="radio" name="level"> No, I am a beginner
-<br>
-<input type="radio" name="level"> Yes, a little bit
-<br>
-<input type="radio" name="level"> Yes, I can cook well
+                <div class="field">
+                    <label for="class">Which Class Do You Want To Join?</label>
+                    <select id="class" name="class" required>
+                        <option value="">Choose a class</option>
+                        <option>Ugali + Sukuma Wiki - Monday - Ksh 500</option>
+                        <option>Soft Chapati - Wednesday - Ksh 500</option>
+                        <option>Pilau - Friday - Ksh 500</option>
+                        <option>Githeri + Mukimo - Saturday - Ksh 500</option>
+                        <option>Beef Stew + Mandazi + Kenyan Chai - Sunday - Ksh 500</option>
+                        <option>All Classes - Ksh 2000</option>
+                    </select>
+                </div>
 
-<br>
-<br>
-<input type="submit" value="Sign Me Up">
-</form>
+                <fieldset class="field">
+                    <legend>Have You Cooked Before?</legend>
+                    <label class="choice">
+                        <input type="radio" name="experience" value="beginner" required>
+                        No, I am a beginner
+                    </label>
+                    <label class="choice">
+                        <input type="radio" name="experience" value="some">
+                        Yes, a little bit
+                    </label>
+                    <label class="choice">
+                        <input type="radio" name="experience" value="confident">
+                        Yes, I can cook well
+                    </label>
+                </fieldset>
 
-<p>After you sign up and we check your payment, we will send you the YouTube live link.</p>
-<p>If you have not paid, your sign up will not be accepted.</p>
+                <button class="button" type="submit">Sign Me Up</button>
+            </form>
 
-<p>Learn Your Roots 2026 Made in Kenya</p>
+            <p>After you sign up and we check your payment, we will send you the YouTube live link.</p>
+            <p>If you have not paid, your sign up will not be accepted.</p>
+        </div>
+    </main>
 
+    <footer class="site-footer">
+        <p>Learn Your Roots 2026 &middot; Made in Kenya</p>
+    </footer>
 </body>
 </html>

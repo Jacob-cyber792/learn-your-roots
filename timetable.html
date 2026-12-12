@@ -1,54 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
-   <html>
 <head>
     <meta charset="UTF-8">
-    <title></title>
-    <link rel="stylesheet" href="timetable.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Live Timetable | Learn Your Roots</title>
+    <meta name="description" content="The weekly YouTube live cooking schedule for Learn Your Roots, in East Africa Time.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<h1>Our YouTube Live Timetable</h1>
-<p>Join us live on YouTube and learn how to cook with us.</p>
-<p>YouTube:Learn your roots</p>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">About</a></li>
+                <li><a href="timetable.html" aria-current="page">Timetable</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<table border="1">
-<tr>
-<th>Day</th>
-<th>Time</th>
-<th>What We Will Cook</th>
-</tr>
+    <main id="main-content">
+        <h1 class="page-title">Our YouTube Live Timetable</h1>
 
-<tr>
-<td>Monday</td>
-<td>6:00 PM</td>
-<td>Ugali + Sukuma Wiki</td>
-</tr>
+        <div class="container">
+            <p>Join us live on YouTube and learn how to cook with us.</p>
+            <p>YouTube: Learn Your Roots</p>
 
-<tr>
-<td>Wednesday</td>
-<td>6:00 PM</td>
-<td>Soft Chapati</td>
-</tr>
+            <div class="table-wrap">
+                <table>
+                    <caption>Weekly live cooking classes</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Day</th>
+                            <th scope="col">Time</th>
+                            <th scope="col">What We Will Cook</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>6:00 PM</td>
+                            <td>Ugali + Sukuma Wiki</td>
+                        </tr>
+                        <tr>
+                            <td>Wednesday</td>
+                            <td>6:00 PM</td>
+                            <td>Soft Chapati</td>
+                        </tr>
+                        <tr>
+                            <td>Friday</td>
+                            <td>6:00 PM</td>
+                            <td>Pilau</td>
+                        </tr>
+                        <tr>
+                            <td>Saturday</td>
+                            <td>11:00 AM</td>
+                            <td>Githeri + Mukimo</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td>11:00 AM</td>
+                            <td>Beef Stew + Mandazi + Kenyan Chai</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
 
-<tr>
-<td>Friday</td>
-<td>6:00 PM</td>
-<td>Pilau</td>
-</tr>
+            <p>All times are East Africa Time.</p>
+            <p>If you miss the live, the video will stay on YouTube.</p>
+        </div>
+    </main>
 
-<tr>
-<td>Saturday</td>
-<td>11:00 AM</td>
-<td>Githeri + Mukimo</td>
-</tr>
-
-</table>
-
-<p>All times are East Africa Time.</p>
-<p>If you miss the live, the video will stay on YouTube.</p>
-
-
-
+    <footer class="site-footer">
+        <p>Learn Your Roots 2026 &middot; Made in Kenya</p>
+    </footer>
 </body>
 </html>
